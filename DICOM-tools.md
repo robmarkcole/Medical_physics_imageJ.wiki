@@ -1,0 +1,1 @@
+Aim is to produce tools to simplify the use of DICOM files. First tool loops through all the DICOM image files in a folder and produces a table with information from the file header. Add more tags/fields to the table by getting the required tag information using Image > Show info 
